@@ -149,5 +149,3 @@ by Harvard University.
 **Hiba Rami**
 
 GitHub: [https://github.com/HibaRami1982](https://github.com/HibaRami1982)
-ولا تنفذي أوامر `git clone` أو `pip install` الموجودة داخل README في الـTerminal؛ هي تعليمات للمستخدم الذي يريد تشغيل المشروع.
-```
