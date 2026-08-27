@@ -1,0 +1,118 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: white;
+}
+
+/* Top Links */
+
+.top-links {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    gap: 20px;
+}
+
+.top-links a {
+    text-decoration: none;
+    color: #1a0dab;
+    font-size: 14px;
+}
+
+/* Main Container */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 150px;
+}
+
+/* Logo */
+
+.logo {
+    font-size: 60px;
+    margin-bottom: 30px;
+    color: #4285F4;
+}
+
+.blue {
+    color: #4285F4;
+}
+
+/* Search Box */
+
+.search-box {
+    width: 550px;
+    padding: 14px 20px;
+    border-radius: 30px;
+    border: 1px solid #dcdcdc;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,.28);
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.btn {
+    padding: 12px 20px;
+    border: none;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn:hover {
+    border: 1px solid #c6c6c6;
+}
+
+/* Advanced Search */
+
+.advanced-container {
+    margin: 50px;
+}
+
+.advanced-container h2 {
+    color: #d93025;
+    margin-bottom: 40px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.row label {
+    width: 250px;
+    font-size: 14px;
+}
+
+.row input {
+    width: 500px;
+    padding: 10px;
+    border: 1px solid #dcdcdc;
+}
+
+.advanced-btn {
+    margin-left: 250px;
+}
+
+.advanced-search-btn {
+    background-color: #4285F4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
