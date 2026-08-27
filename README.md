@@ -1,140 +1,72 @@
-# CS50 Wiki
+# CS50 Search
 
-A Django-based encyclopedia web application inspired by Wikipedia.
+A front-end search engine interface inspired by Google Search, built with HTML, CSS, and JavaScript.
 
 ## About
 
-CS50 Wiki is a web application developed as part of Harvard University's CS50 Web Programming with Python and JavaScript course.
+CS50 Search is a web application developed as part of Harvard University's CS50 Web Programming with Python and JavaScript course.
 
-The application allows users to browse encyclopedia entries, search for articles, create new entries, edit existing entries, and navigate between related pages.
+The project recreates the core search experience of Google, including standard search, image search, and advanced search functionality.
 
 ## Features
 
-- Browse encyclopedia entries
-- Search for entries
-- View individual articles
-- Create new entries using Markdown
-- Edit existing entries
-- Random page navigation
-- Markdown rendering
-- Responsive user interface
+- Standard Google-style search
+- Google Images-style search
+- Advanced search
+- "I'm Feeling Lucky" functionality
+- Search query handling
+- Navigation between search pages
+- Responsive and clean user interface
+- Custom CSS styling
 
 ## Technologies
 
-- Python
-- Django
 - HTML
 - CSS
 - JavaScript
-- Markdown
-- SQLite
 
 ## Project Structure
 
 ```text
-cs50-wiki/
+cs50-search/
 │
-├── encyclopedia/
-│   ├── migrations/
-│   ├── static/
-│   ├── templates/
-│   ├── admin.py
-│   ├── apps.py
-│   ├── models.py
-│   ├── urls.py
-│   └── views.py
-│
-├── entries/
-│
-├── wiki/
-│   ├── settings.py
-│   ├── urls.py
-│   ├── asgi.py
-│   └── wsgi.py
-│
-├── manage.py
-└── .gitignore
+├── index.html
+├── image.html
+├── advanced.html
+├── styles.css
+└── ...
 ````
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/HibaRami1982/cs50-wiki.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd cs50-wiki
-```
-
-Install the required dependencies:
-
-```bash
-pip install django markdown2
-```
-
-Apply the migrations:
-
-```bash
-python manage.py migrate
-```
-
-Start the development server:
-
-```bash
-python manage.py runserver
-```
-
-Open the application in your browser at:
-
-```text
-http://127.0.0.1:8000/
-```
 
 ## How It Works
 
-### Browse Entries
+### Google Search
 
-Users can browse available encyclopedia entries from the main page.
+Users can enter a search query and submit it to perform a standard Google search.
 
-### Search
+### Image Search
 
-Users can search for encyclopedia entries. The application supports searching for both exact and partial matches.
+The image search page allows users to enter a query and search for images.
 
-### Create Entries
+### Advanced Search
 
-Users can create new encyclopedia entries using Markdown content.
+The advanced search page provides multiple fields for more specific search queries.
 
-### Edit Entries
+### I'm Feeling Lucky
 
-Existing entries can be edited and updated using Markdown.
-
-### Random Page
-
-Users can navigate to a randomly selected encyclopedia entry.
-
-### Markdown Rendering
-
-Markdown content is converted into HTML for a formatted and readable article experience.
+The "I'm Feeling Lucky" option redirects the user directly to the first search result.
 
 ## Learning Objectives
 
 This project demonstrates practical experience with:
 
-* Django models and views
-* URL routing
-* Django templates
-* Template inheritance
-* Forms and validation
-* CRUD functionality
-* Markdown processing
-* Search functionality
-* Static files
-* Database operations
-* Building a complete web application
+* HTML forms
+* CSS styling
+* URL parameters
+* Query strings
+* Form submission
+* Front-end web development
+* Responsive user interfaces
+* Recreating an existing web interface
 
 ## Course
 
